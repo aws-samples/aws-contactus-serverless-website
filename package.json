@@ -4,13 +4,13 @@
     "version": "1.0.0",
     "private": true,
     "dependencies": {
-        "@aws-sdk/client-secrets-manager": "^3.995.0",
-        "@aws-sdk/client-ses": "^3.995.0",
-        "@aws-sdk/client-sts": "^3.995.0"
+        "@aws-sdk/client-secrets-manager": "^3.1196.0",
+        "@aws-sdk/client-ses": "^3.1196.0",
+        "@aws-sdk/client-sts": "^3.1196.0"
     },
     "devDependencies": {
         "aws-sdk-client-mock": "^4.1.0",
-        "jest": "^30.4.2"
+        "jest": "^30.5.2"
     },
     "scripts": {
         "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
@@ -32,6 +32,8 @@
         ]
     },
     "overrides": {
-        "semver": "^7.5.3"
+        "semver": "^7.5.3",
+        "glob": "^15.0.10",
+        "minimatch": "^11.0.22"
     }
 }
